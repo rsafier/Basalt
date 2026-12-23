@@ -135,6 +135,7 @@ ARGS=(
   -device e1000e,netdev=net0,rombar=0
   -device qemu-xhci,id=xhci,msix=on
   -device usb-kbd,bus=xhci.0
+  -device virtio-rng-pci
 )
 
 if [ "$HEADLESS" -eq 1 ]; then
